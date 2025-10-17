@@ -1,0 +1,287 @@
+.pagina_principal{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(./assets/fundo.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.pagina_principal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.1.8); /* ← muda aqui */
+  z-index: 0;
+}
+
+
+.button{
+    position: relative;
+    z-index: 1;
+    margin-top: 40px;
+    border-radius:  40px;
+    background-color: transparent;
+    border: 3px solid white;
+    width: 20vw;
+    height: 10vh;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-bottom: 100px;
+    font-size: 30px;
+    font-family: 'Cormorant Garamond', sans-serif;
+                                                
+}
+
+.button-palavra{
+    color: white;
+}
+
+button:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.05);
+}
+
+h1{
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 110px;
+    color: white;
+    font-family: 'Cormorant Garamond', sans-serif;
+    margin-top: 200px;
+}
+.frase-login{
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    margin-bottom: 90px;
+    font-size: 20px;
+    color: white;
+    font-family: 'Cormorant Garamond', sans-serif;
+
+}
+
+/*pagina_login*/
+
+.tela_login{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url(./assets/pagina_login2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0.9;
+    background-color: rgba(255, 255, 255, 0.5); 
+}
+
+
+.login{
+    width: 40vw;
+    height: 60vh;
+    background-color: white;
+    padding: 8px;
+    border-radius: 50px;
+    color: white;
+    display: flex;
+    flex-direction: column; 
+    gap: 7px; 
+    align-items: center;
+    border: 2px solid #370617;
+}
+
+h2{
+    font-size: 40px;
+    color: #370617;
+    
+}
+
+.titulo-email{
+    color:#370617 ;
+    font-size: 15px;
+}
+.titulo-senha{
+    color:#370617 ;
+    font-size: 15px;
+}
+.passaword{
+    width: 20vw;
+    height: 3vh;
+    border: none;            
+    border-bottom: 2px solid #370617;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.email{
+    width: 20vw;
+    height: 3vh;
+    border: none;            
+    border-bottom: 2px solid #370617;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+
+.botao-entre{
+    margin-top: 20px;
+    border: 3px solid #370617;
+    border-radius: 20px;
+    width: 10vw;
+    height: 4vh;
+}
+.login-redes {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-top: 20px;
+  margin-right: 65px;
+  justify-content: center;
+}
+
+.login-redes a {
+  text-decoration: none;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: 0.3s;
+}
+
+.btn-facebook {
+  background-color: #1877F2;
+}
+
+.btn-facebook:hover {
+  background-color: #145dbf;
+}
+
+.btn-instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.btn-instagram:hover {
+  opacity: 0.8;
+}
+
+.btn-google {
+  background-color: #4285F4;
+}
+
+.btn-google:hover {
+  background-color: #357ae8;
+}
+
+h3{
+    margin-top: 60px;
+    font-size: 20px;
+}
+
+.botao-cadastro{
+    margin-top: 20px;
+    border: 3px solid #370617;
+    border-radius: 20px;
+    width: 15vw;
+    height: 6vh; 
+    background-color: white; 
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    display: flex;
+    text-decoration: none;
+     
+}
+.botao-login{
+  text-decoration: none;
+}
+
+.cadastro-palavra{
+  font-size: 12px;
+  font-family:  Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+}
+.entre-palavra{
+  font-size: 12px;
+  font-family:  Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*tela-cadastro*/
+.tela-cadastro{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url(./assets/pagina_login2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0.9;
+    background-color: rgba(255, 255, 255, 0.5); 
+
+}
+
+.cadastro{
+    width: 40vw;
+    height: 90vh;
+    background-color: white;
+    padding: 8px;
+    border-radius: 50px;
+    color: white;
+    display: flex;
+    flex-direction: column; 
+    gap: 7px; 
+    align-items: center;
+    border: 2px solid #370617;
+}
+
+.titulo-cadastro{
+   color: #370617;
+   font-size: 30px;
+   text-align: center;
+}
+
+.nome{
+   border: none;            
+   border-bottom: 2px solid #370617;
+   width: 20vw;
+}
+
+.nome_usuario{
+   color: #370617;
+   font-size: 15px;
+}
+.email-cadastro{
+   color: #370617;
+   font-size: 15px;
+}
+.criar-senha{
+  color: #370617;
+  font-size: 15px;
+}
+.cadastro-confirme{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 15px;
+  color: #370617;
+  text-decoration: none; /* remove sublinhado do texto */
+  margin: 0; 
+}
+.botao-link{
+  text-decoration: none;
+  margin-top: 40px;
+}
